@@ -1,0 +1,22 @@
+{
+  "name": "Roxy",
+  "short_name": "Roxy",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101112",
+  "theme_color": "#101112",
+  "icons": [
+    {
+      "src": "happy.png",
+      "sizes": "280x280",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "neutral.png",
+      "sizes": "280x280",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
